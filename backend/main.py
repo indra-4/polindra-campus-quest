@@ -20,7 +20,9 @@ from supabase import Client, create_client
 
 BASE_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = BASE_DIR.parent
-GEOJSON_PATH = PROJECT_ROOT / "public" / "data" / "polindra_buildings.geojson"
+LOCAL_GEOJSON_PATH = BASE_DIR / "data" / "polindra_buildings.geojson"
+ROOT_GEOJSON_PATH = PROJECT_ROOT / "public" / "data" / "polindra_buildings.geojson"
+GEOJSON_PATH = LOCAL_GEOJSON_PATH if LOCAL_GEOJSON_PATH.exists() else ROOT_GEOJSON_PATH
 
 load_dotenv(BASE_DIR / ".env")
 

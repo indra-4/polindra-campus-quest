@@ -1,0 +1,438 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.2812064,
+              -6.4084772
+            ],
+            [
+              108.2816619,
+              -6.4084772
+            ],
+            [
+              108.2816619,
+              -6.4081192
+            ],
+            [
+              108.2812064,
+              -6.4081192
+            ],
+            [
+              108.2812064,
+              -6.4084772
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gedung-direktorat",
+        "name": "Gedung Direktorat / BAAK",
+        "category": "Administrasi",
+        "height": 18,
+        "color": "#7CC4FA",
+        "description": "Pusat administrasi utama Polindra tempat layanan akademik, kemahasiswaan, registrasi, dan kantor pimpinan berada."
+      },
+      "id": 1
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.2808794,
+              -6.4083442
+            ],
+            [
+              108.2811017,
+              -6.4083442
+            ],
+            [
+              108.2811017,
+              -6.407739
+            ],
+            [
+              108.2808794,
+              -6.407739
+            ],
+            [
+              108.2808794,
+              -6.4083442
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gedung-teknik-informatika",
+        "name": "Gedung Teknik Informatika",
+        "category": "Akademik",
+        "height": 15,
+        "color": "#86EFAC",
+        "description": "Area perkuliahan dan laboratorium komputer Jurusan Teknik Informatika untuk praktikum pemrograman, jaringan, dan AI."
+      },
+      "id": 2
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.2804066,
+              -6.4084103
+            ],
+            [
+              108.2807505,
+              -6.4084103
+            ],
+            [
+              108.2807505,
+              -6.4082126
+            ],
+            [
+              108.2804066,
+              -6.4082126
+            ],
+            [
+              108.2804066,
+              -6.4084103
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "gedung-kesehatan",
+        "name": "Gedung Kesehatan",
+        "category": "Akademik",
+        "height": 14,
+        "color": "#FDE68A",
+        "description": "Gedung kuliah dan laboratorium simulasi praktik keperawatan bagi mahasiswa jurusan kesehatan."
+      },
+      "id": 3
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.2812646,
+              -6.4095382
+            ],
+            [
+              108.2820705,
+              -6.4095382
+            ],
+            [
+              108.2820705,
+              -6.4088699
+            ],
+            [
+              108.2812646,
+              -6.4088699
+            ],
+            [
+              108.2812646,
+              -6.4095382
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id": "student-center",
+        "name": "Student Center",
+        "category": "Kemahasiswaan",
+        "height": 8,
+        "color": "#FDBA74",
+        "description": "Pusat kegiatan mahasiswa, sekretariat UKM, ruang kumpul santai, dan tempat penyelenggaraan acara kampus."
+      },
+      "id": 5
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Musola"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.282257,
+              -6.4085631
+            ],
+            [
+              108.2824511,
+              -6.4085581
+            ],
+            [
+              108.2824555,
+              -6.4084331
+            ],
+            [
+              108.2822577,
+              -6.408442
+            ],
+            [
+              108.282257,
+              -6.4085631
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Gedung-Teknik-Mesin"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.2805552,
+              -6.4091683
+            ],
+            [
+              108.2805402,
+              -6.4086944
+            ],
+            [
+              108.2807624,
+              -6.4086828
+            ],
+            [
+              108.2807709,
+              -6.409157
+            ],
+            [
+              108.2805552,
+              -6.4091683
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Gedung-Teknik-TPTU"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.2810777,
+              -6.4091646
+            ],
+            [
+              108.2808643,
+              -6.4091534
+            ],
+            [
+              108.2808561,
+              -6.4086856
+            ],
+            [
+              108.281065,
+              -6.4086649
+            ],
+            [
+              108.2810777,
+              -6.4091646
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Kantin-Polindra"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              108.2805754,
+              -6.4077891
+            ],
+            [
+              108.2807628,
+              -6.4077858
+            ],
+            [
+              108.2807709,
+              -6.4077
+            ],
+            [
+              108.280574,
+              -6.4077036
+            ],
+            [
+              108.2805754,
+              -6.4077891
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jalan"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.2826653,
+            -6.4083218
+          ],
+          [
+            108.2822072,
+            -6.4083111
+          ],
+          [
+            108.2822041,
+            -6.4082326
+          ],
+          [
+            108.2820739,
+            -6.4082263
+          ],
+          [
+            108.2820637,
+            -6.4083601
+          ],
+          [
+            108.2821949,
+            -6.4083645
+          ],
+          [
+            108.2822021,
+            -6.4083084
+          ],
+          [
+            108.282198,
+            -6.4083643
+          ],
+          [
+            108.2820637,
+            -6.4083601
+          ],
+          [
+            108.2821157,
+            -6.409604
+          ],
+          [
+            108.2811714,
+            -6.4096139
+          ],
+          [
+            108.2811553,
+            -6.4085159
+          ],
+          [
+            108.2804861,
+            -6.4085368
+          ],
+          [
+            108.2808258,
+            -6.408524
+          ],
+          [
+            108.2808299,
+            -6.4091447
+          ],
+          [
+            108.2808162,
+            -6.4078483
+          ],
+          [
+            108.2808229,
+            -6.4085339
+          ],
+          [
+            108.2811495,
+            -6.4085215
+          ],
+          [
+            108.2811485,
+            -6.4080698
+          ],
+          [
+            108.2817474,
+            -6.4080539
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jalan"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.2817475,
+            -6.4080574
+          ],
+          [
+            108.2817376,
+            -6.4085358
+          ],
+          [
+            108.2811456,
+            -6.4085233
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "jalan"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            108.2820785,
+            -6.4082264
+          ],
+          [
+            108.2819209,
+            -6.4082324
+          ],
+          [
+            108.281912,
+            -6.407919
+          ],
+          [
+            108.2817575,
+            -6.4079218
+          ],
+          [
+            108.2817373,
+            -6.4080542
+          ]
+        ]
+      }
+    }
+  ]
+}
