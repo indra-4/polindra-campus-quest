@@ -137,7 +137,7 @@ export function DPadControls({ onDirectionChange }: DPadControlsProps) {
   return (
     <div
       aria-label="Kontrol gerak virtual"
-      className="fixed right-3 bottom-4 z-20 flex flex-col items-end gap-1.5 lg:right-4 lg:bottom-[168px]"
+      className="fixed right-3 bottom-[max(1rem,env(safe-area-inset-bottom))] z-20 flex flex-col items-end gap-1.5 lg:right-4 lg:bottom-[168px]"
     >
       <div className="flex overflow-hidden rounded-lg border border-[#6b4b33] bg-[#3d2a1e]/90 p-0.5 text-[9px] font-bold tracking-wide text-[#dfcba3] uppercase shadow-sm">
         <button

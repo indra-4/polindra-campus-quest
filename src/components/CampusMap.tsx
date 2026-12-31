@@ -204,7 +204,7 @@ export function CampusMap() {
   }, [showHome, isPaused, nearbyBuilding, activeQuestModalId, showCertificateModal, handleInteractNearby, togglePaused]);
 
   return (
-    <div className="relative h-screen w-screen overflow-hidden bg-[#89cf77]">
+    <div className="relative h-screen h-dvh w-screen overflow-hidden bg-[#89cf77]">
       <canvas
         ref={canvasRef}
         className="no-print block h-full w-full cursor-grab touch-none active:cursor-grabbing"
@@ -471,7 +471,7 @@ export function CampusMap() {
           </div>
 
           {controlMode === 'virtual' && (
-            <div className="no-print animate-panel-in">
+            <div className="no-print">
               <DPadControls onDirectionChange={setVirtualDirection} />
             </div>
           )}
