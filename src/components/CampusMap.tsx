@@ -204,7 +204,7 @@ export function CampusMap() {
   }, [showHome, isPaused, nearbyBuilding, activeQuestModalId, showCertificateModal, handleInteractNearby, togglePaused]);
 
   return (
-    <div className="relative h-screen h-dvh w-screen overflow-hidden bg-[#89cf77]">
+    <div className="relative h-dvh w-screen overflow-hidden bg-[#89cf77]">
       <canvas
         ref={canvasRef}
         className="no-print block h-full w-full cursor-grab touch-none active:cursor-grabbing"
@@ -292,7 +292,7 @@ export function CampusMap() {
           )}
 
           {/* Dock kontrol bawah-kiri (mobile) / kanan-atas (desktop) — rapi, bebas emoji berlebihan */}
-          <div className="no-print fixed bottom-4 left-3 z-10 flex max-w-[calc(100vw-160px)] flex-col items-start gap-1.5 lg:top-3.5 lg:right-4 lg:bottom-auto lg:left-auto lg:max-w-none lg:flex-row lg:items-center lg:gap-2">
+          <div className="no-print mobile-safe-left-dock fixed left-3 z-20 flex max-w-[calc(100vw-160px)] flex-col items-start gap-1.5 lg:top-3.5 lg:right-4 lg:left-auto lg:max-w-none lg:flex-row lg:items-center lg:gap-2">
             <div className="flex flex-wrap items-center gap-1.5">
               {nearbyBuilding && !activeQuestModalId && !showCertificateModal && (
                 <button
