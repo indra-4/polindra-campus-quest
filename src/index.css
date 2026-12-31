@@ -1,0 +1,344 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 11px;
+}
+
+@keyframes player-pulse {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.85);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.85);
+    opacity: 0;
+  }
+}
+
+.player-marker {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.player-marker__pulse {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  background-color: rgba(14, 165, 233, 0.35);
+  animation: player-pulse 1.8s ease-out infinite;
+}
+
+.player-marker__badge {
+  position: relative;
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #38bdf8, #0284c7);
+  border: 3px solid #ffffff;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  line-height: 1;
+}
+
+@keyframes quest-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+/* WAJIB: outer anchor polos tanpa transform/animation agar tidak menimpa posisi MapLibre Marker. */
+.quest-marker-anchor {
+  pointer-events: auto;
+}
+
+.quest-marker-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  user-select: none;
+}
+
+.quest-marker-inner--hidden {
+  display: none;
+}
+
+.quest-marker-inner--active {
+  cursor: pointer;
+  animation: quest-bounce 1.25s ease-in-out infinite;
+}
+
+.quest-marker-npc {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  background: #fffbeb;
+  border: 2px solid #d97706;
+  box-shadow: 0 3px 8px rgba(74, 44, 29, 0.35);
+  font-size: 16px;
+  line-height: 1;
+}
+
+.quest-marker-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ffffff;
+  border-radius: 9999px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.quest-marker-badge--active {
+  width: 24px;
+  height: 24px;
+  background: linear-gradient(135deg, #facc15, #f59e0b);
+  color: #451a03;
+  font-size: 15px;
+  box-shadow: 0 4px 10px rgba(245, 158, 11, 0.55);
+}
+
+.quest-marker-badge--done {
+  width: 26px;
+  height: 26px;
+  background: linear-gradient(135deg, #34d399, #059669);
+  color: #ffffff;
+  font-size: 14px;
+  box-shadow: 0 4px 10px rgba(5, 150, 105, 0.4);
+}
+
+.flag-marker-anchor {
+  pointer-events: none;
+}
+
+.flag-marker-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 9999px;
+  background: rgba(255, 251, 235, 0.92);
+  border: 2px solid #d97706;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+  font-size: 14px;
+  line-height: 1;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #orientation-certificate,
+  #orientation-certificate * {
+    visibility: visible;
+  }
+
+  #orientation-certificate {
+    position: fixed;
+    inset: 0;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    max-width: none;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #ffffff;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
+
+@keyframes panel-in {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes modal-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.88) translateY(12px);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.02) translateY(-2px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes title-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes xp-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+@keyframes btn-pulse {
+  0%,
+  100% {
+    box-shadow: 0 5px 0 #b45309, 0 0 0 0 rgba(250, 204, 21, 0.45);
+  }
+  50% {
+    box-shadow: 0 5px 0 #b45309, 0 0 0 9px rgba(250, 204, 21, 0);
+  }
+}
+
+.animate-panel-in {
+  animation: panel-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-modal-pop {
+  animation: modal-pop 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.24s ease-out both;
+}
+
+.animate-title-float {
+  animation: title-float 3.2s ease-in-out infinite;
+}
+
+.animate-cta-pulse {
+  animation: btn-pulse 2.2s ease-in-out infinite;
+}
+
+.xp-bar-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.xp-bar-shimmer::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  animation: xp-shimmer 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-panel-in,
+  .animate-modal-pop,
+  .animate-fade-in,
+  .animate-title-float,
+  .animate-cta-pulse,
+  .xp-bar-shimmer::after {
+    animation: none;
+  }
+}
+
+/* Sistem permukaan & tombol Cozy RPG yang konsisten (kayu espresso + perkamen hangat) */
+.rpg-wood {
+  background-color: #3d2a1e;
+  border: 2px solid #6b4b33;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 236, 200, 0.14),
+    0 3px 0 #261911,
+    0 6px 14px rgba(0, 0, 0, 0.18);
+  color: #f4e8cf;
+}
+
+.rpg-paper {
+  background-color: rgba(247, 239, 222, 0.96);
+  border: 2px solid #9f7d55;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    0 3px 0 rgba(90, 62, 38, 0.35),
+    0 8px 18px rgba(32, 22, 14, 0.16);
+  color: #3b281c;
+}
+
+.rpg-inset {
+  background-color: #ede1c8;
+  border: 1px solid #c9ae86;
+}
+
+.rpg-divider {
+  border-color: #d6c09d;
+}
+
+.rpg-btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  color: #f0e2c6;
+  transition: background-color 120ms ease, transform 80ms ease;
+}
+
+.rpg-btn-icon:hover {
+  background-color: rgba(255, 236, 200, 0.14);
+}
+
+.rpg-btn-icon:active {
+  transform: translateY(1px);
+}
