@@ -253,6 +253,16 @@ app.add_middleware(
 )
 
 
+@app.get("/")
+def root_status() -> dict[str, Any]:
+    return {
+        "status": "ok",
+        "service": "Polindra Campus Quest API",
+        "health_endpoint": "/api/health",
+        "docs_endpoint": "/docs",
+    }
+
+
 @app.get("/api/health")
 def health_check() -> dict[str, Any]:
     return {
